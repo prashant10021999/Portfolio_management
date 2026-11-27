@@ -1,0 +1,51 @@
+number,module,title,original,file,original_code_cells,executed,supplemental_code_cells,figures,outputs,seconds,status
+0,Foundations,Start here — your first NSE portfolio,,00_start_here.ipynb,0,0,0,2,7,2.7,passed
+1,Foundations,Maximum Sharpe Ratio,mean_risk/plot_1_maximum_sharpe_ratio.ipynb,01_1_maximum_sharpe_ratio.ipynb,10,10,0,2,8,2.2,passed
+2,Foundations,Minimum CVaR,mean_risk/plot_2_minimum_CVaR.ipynb,02_2_minimum_cvar.ipynb,10,10,0,2,8,2.9,passed
+3,Foundations,Efficient Frontier,mean_risk/plot_3_efficient_frontier.ipynb,03_3_efficient_frontier.ipynb,8,8,0,3,6,4.8,passed
+4,Foundations,Investment Horizon,data_preparation/plot_1_investment_horizon.ipynb,04_1_investment_horizon.ipynb,5,5,0,2,4,2.8,passed
+5,Foundations,Mean-Variance-CDaR Surface,mean_risk/plot_4_mean_variance_cdar.ipynb,05_4_mean_variance_cdar.ipynb,9,9,0,3,10,39.6,passed
+6,Portfolio rules and costs,Weight Constraints,mean_risk/plot_5_weight_constraints.ipynb,06_5_weight_constraints.ipynb,12,12,0,1,19,2.1,passed
+7,Portfolio rules and costs,Transaction Costs,mean_risk/plot_6_transaction_costs.ipynb,07_6_transaction_costs.ipynb,13,13,0,1,6,3.9,passed
+8,Portfolio rules and costs,Management Fees,mean_risk/plot_7_management_fees.ipynb,08_7_management_fees.ipynb,9,9,0,1,4,4.3,passed
+9,Portfolio rules and costs,Tracking Error,mean_risk/plot_10_tracking_error.ipynb,09_10_tracking_error.ipynb,7,7,0,1,6,2.6,passed
+10,Portfolio rules and costs,Cardinality Constraints,mean_risk/plot_15_mip_cardinality_constraints.ipynb,10_15_mip_cardinality_constraints.ipynb,7,7,0,2,6,15.8,passed
+11,Portfolio rules and costs,Threshold Constraints,mean_risk/plot_16_mip_threshold_constraints.ipynb,11_16_mip_threshold_constraints.ipynb,4,4,0,1,4,5.0,passed
+12,Portfolio rules and costs,Failure and Fallbacks,mean_risk/plot_17_failure_and_fallbacks.ipynb,12_17_failure_and_fallbacks.ipynb,25,25,0,1,19,4.4,passed
+13,Diversification and risk budgets,Maximum Diversification,maximum_diversification/plot_1_maximum_diversification.ipynb,13_1_maximum_diversification.ipynb,9,9,0,2,6,2.7,passed
+14,Diversification and risk budgets,Risk Parity - Variance,risk_budgeting/plot_1_risk_parity_variance.ipynb,14_1_risk_parity_variance.ipynb,10,10,0,4,7,3.1,passed
+15,Diversification and risk budgets,Risk Budgeting - CVaR,risk_budgeting/plot_2_risk_budgeting_CVaR.ipynb,15_2_risk_budgeting_cvar.ipynb,11,11,0,4,7,2.9,passed
+16,Diversification and risk budgets,Risk Parity - Covariance shrinkage,risk_budgeting/plot_3_risk_parity_ledoit_wolf.ipynb,16_3_risk_parity_ledoit_wolf.ipynb,7,7,0,1,4,2.6,passed
+17,Diversification and risk budgets,Hierarchical Risk Parity - CVaR,clustering/plot_1_hrp_cvar.ipynb,17_1_hrp_cvar.ipynb,13,13,0,8,12,5.6,passed
+18,Diversification and risk budgets,Hierarchical Equal Risk Contribution - CDaR,clustering/plot_2_herc_cdar.ipynb,18_2_herc_cdar.ipynb,11,11,0,8,10,4.2,passed
+19,Diversification and risk budgets,Nested Clusters Optimization,clustering/plot_4_nco.ipynb,19_4_nco.ipynb,10,10,0,6,9,7.2,passed
+20,Diversification and risk budgets,Hierarchical Equal Risk Contribution with Graph Distance,clustering/plot_graph_distance.ipynb,20_graph_distance.ipynb,11,11,0,3,8,2.8,passed
+21,Asset selection and validation,Drop Highly Correlated Assets,pre_selection/plot_1_drop_correlated.ipynb,21_1_drop_correlated.ipynb,12,12,0,2,8,26.6,passed
+22,Asset selection and validation,Select Best Performers,pre_selection/plot_2_select_best_performers.ipynb,22_2_select_best_performers.ipynb,11,11,0,3,5,26.0,passed
+23,Asset selection and validation,Custom Pre-selection Using Volumes,pre_selection/plot_3_custom_pre_selection_volumes.ipynb,23_3_custom_pre_selection_volumes.ipynb,9,9,0,2,4,3.1,passed
+24,Asset selection and validation,"Handling Incomplete Datasets: Inception, Expiry, and Default",pre_selection/plot_4_incomplete_dataset.ipynb,24_4_incomplete_dataset.ipynb,7,7,0,1,5,3.4,passed
+25,Asset selection and validation,Multiple Randomized Cross-Validation,model_selection/plot_1_multiple_randomized_cv.ipynb,25_1_multiple_randomized_cv.ipynb,13,13,0,6,9,170.7,passed
+26,Asset selection and validation,HRP vs HERC,clustering/plot_3_hrp_vs_herc.ipynb,26_3_hrp_vs_herc.ipynb,15,15,0,4,9,230.7,passed
+27,Asset selection and validation,NCO - Combinatorial Purged CV,clustering/plot_5_nco_grid_search.ipynb,27_5_nco_grid_search.ipynb,13,13,0,3,9,127.8,passed
+28,Asset selection and validation,Schur Complementary Allocation,clustering/plot_6_schur.ipynb,28_6_schur.ipynb,15,15,0,6,10,39.7,passed
+29,Asset selection and validation,Stacking Optimization,ensemble/plot_1_stacking.ipynb,29_1_stacking.ipynb,15,15,0,4,9,47.0,passed
+30,"Estimation, factors and investor views",Empirical Prior,mean_risk/plot_11_empirical_prior.ipynb,30_11_empirical_prior.ipynb,4,4,0,1,3,2.2,passed
+31,"Estimation, factors and investor views",L1 and L2 Regularization,mean_risk/plot_8_regularization.ipynb,31_8_regularization.ipynb,11,11,0,5,11,40.2,passed
+32,"Estimation, factors and investor views",Uncertainty Set,mean_risk/plot_9_uncertainty_set.ipynb,32_9_uncertainty_set.ipynb,10,10,0,4,9,181.3,passed
+33,"Estimation, factors and investor views",Distributionally Robust CVaR,distributionally_robust_cvar/plot_1_distributionally_robust_cvar.ipynb,33_1_distributionally_robust_cvar.ipynb,6,6,0,2,4,46.0,passed
+34,"Estimation, factors and investor views",Black & Litterman,mean_risk/plot_12_black_and_litterman.ipynb,34_12_black_and_litterman.ipynb,6,6,0,2,4,2.7,passed
+35,"Estimation, factors and investor views",Time-Series Factor Model,mean_risk/plot_13_factor_model.ipynb,35_13_factor_model.ipynb,10,10,0,2,6,4.8,passed
+36,"Estimation, factors and investor views",Black & Litterman Factor Model,mean_risk/plot_14_black_litterman_factor_model.ipynb,36_14_black_litterman_factor_model.ipynb,7,7,0,2,5,6.6,passed
+37,"Estimation, factors and investor views",Characteristics Factor Model,factor_models/plot_characteristics_factor_model.ipynb,37_characteristics_factor_model.ipynb,22,22,2,8,18,69.0,passed
+38,"Estimation, factors and investor views",Factor-Constrained Portfolio and Attribution,factor_models/plot_factor_constrained_portfolio.ipynb,38_factor_constrained_portfolio.ipynb,24,24,1,11,20,58.6,passed
+39,"Estimation, factors and investor views",Alpha Research and Factor-Neutral Portfolio,factor_models/plot_alpha_factor_neutral_portfolio.ipynb,39_alpha_factor_neutral_portfolio.ipynb,25,25,1,10,19,65.1,passed
+40,Simulation and stress testing,Bivariate Copulas,synthetic_data/plot_1_bivariate_copulas.ipynb,40_1_bivariate_copulas.ipynb,19,19,0,11,18,3.4,passed
+41,Simulation and stress testing,Vine Copula & Stress Test,synthetic_data/plot_2_vine_copula.ipynb,41_2_vine_copula.ipynb,18,18,0,7,18,11.6,passed
+42,Simulation and stress testing,Minimize CVaR on Stressed Factors,synthetic_data/plot_3_min_CVaR_stressed_factors.ipynb,42_3_min_cvar_stressed_factors.ipynb,8,8,0,2,8,154.4,passed
+43,Simulation and stress testing,Entropy Pooling,entropy_pooling/plot_1_entropy_pooling.ipynb,43_1_entropy_pooling.ipynb,17,17,0,4,16,17.6,passed
+44,Simulation and stress testing,Opinion Pooling,entropy_pooling/plot_2_opinion_pooling.ipynb,44_2_opinion_pooling.ipynb,13,13,0,2,11,16.6,passed
+45,Metadata and online learning,Using Implied Volatility with Metadata Routing,metadata_routing/plot_1_implied_volatility.ipynb,45_1_implied_volatility.ipynb,18,18,0,5,12,14.2,passed
+46,Metadata and online learning,Online Covariance Forecast Evaluation,online_learning/plot_1_online_covariance_forecast_evaluation.ipynb,46_1_online_covariance_forecast_evaluation.ipynb,14,14,0,5,9,28.0,passed
+47,Metadata and online learning,Online Covariance Hyperparameter Tuning,online_learning/plot_2_online_hyperparameter_tuning.ipynb,47_2_online_hyperparameter_tuning.ipynb,9,9,0,1,6,271.9,passed
+48,Metadata and online learning,Online Evaluation of Portfolio Optimization,online_learning/plot_3_online_portfolio_optimization_evaluation.ipynb,48_3_online_portfolio_optimization_evaluation.ipynb,9,9,2,1,8,111.0,passed
+49,Metadata and online learning,Online Schur Allocation with a Changing Universe,online_learning/plot_online_schur_changing_universe.ipynb,49_online_schur_changing_universe.ipynb,7,7,0,1,5,4.8,passed
